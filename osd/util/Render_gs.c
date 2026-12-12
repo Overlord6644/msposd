@@ -1,10 +1,13 @@
 #include "../../bmp/bitmap.h"
+#include <cairo/cairo.h>
+#if defined(_x86)
 #include <X11/Xatom.h>
 #include <X11/Xlib.h>
 #include <X11/Xutil.h>
 #include <X11/extensions/XShm.h>
 #include <cairo/cairo-xlib.h>
-#include <cairo/cairo.h>
+#include <X11/keysym.h>
+#endif
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -17,7 +20,6 @@
 #include <sys/ipc.h>
 #include <sys/shm.h>
 
-#include <X11/keysym.h>
 #include <event2/event.h>
 #include "simple_ini.h"
 
